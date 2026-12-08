@@ -1,0 +1,12 @@
+[submodule "projects/Iago_Academy"]
+	path = projects/Iago_Academy
+	url = https://github.com/HoneyBadgerUniverseLLC/Iago_Academy.git
+	branch = main
+[submodule "projects/LoreSmith"]
+	path = projects/LoreSmith
+	url = https://github.com/HoneyBadgerUniverseLLC/LoreSmith.git
+	branch = main
+[submodule "projects/PebblePal"]
+	path = projects/PebblePal
+	url = https://github.com/HoneyBadgerUniverseLLC/PebblePal.git
+	branch = main
