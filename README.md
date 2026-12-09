@@ -2,12 +2,11 @@
 
 *Honey Badger Universe LLC*
 
-A family of independent games and creative entertainment software.
+A family of independent games and casual entertainment software.
 
 | Project | Purpose |
 | --- | --- |
 | [Iago Academy](projects/Iago_Academy/) | Reversi strategy game and learning |
-| [LoreSmith](projects/LoreSmith/) | Interactive fiction engine, authoring and player suite |
 | [PebblePal](projects/PebblePal/) | Virtual stone companion and casual minigames |
 
 ## Development
